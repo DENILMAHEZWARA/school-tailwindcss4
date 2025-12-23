@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <!-- CSS -->
+    <link
+      href="../src/css/output.css"
+      rel="stylesheet"
+    />
+
+    <!-- Lato Font -->
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- AOS -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/aos@next/dist/aos.css"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar bg-slate-500 shadow-xl py-6 md:py-6 fixed w-full z-50">
+      <div class="container mx-auto px-4">
+        <div class="flex justify-between items-center">
+          <div class="navbar-start">
+            <h1 class="font-bold text-slate-900 text-sm sm:text-base md:text-lg lg:text-xl">SMA Negeri 4 Simeulue Barat</h1>
+          </div>
+          <div class="navbar-center hidden lg:block">
+            <ul class="flex font-medium space-x-4 xl:space-x-6">
+              <li>
+                <a
+                  href="#home"
+                  class="hover:text-blue-600 transition-colors"
+                  >Beranda</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#about"
+                  class="hover:text-blue-600 transition-colors"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#profill"
+                  class="hover:text-blue-600 transition-colors"
+                  >Profill</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#ekskul"
+                  class="hover:text-blue-600 transition-colors"
+                  >Ekstrakulikuler</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#berita"
+                  class="hover:text-blue-600 transition-colors"
+                  >Berita</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#gallery"
+                  class="hover:text-blue-600 transition-colors"
+                  >Gallery</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#contact"
+                  class="hover:text-blue-600 transition-colors"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Mobile Toggle -->
+          <div class="navbar-end flex items-center gap-3">
+            <a
+              href="#"
+              class="font-medium text-white bg-blue-600 px-3 py-2 sm:px-5 sm:py-3 rounded-lg transition-all duration-500 border-2 border-blue-600 hover:bg-transparent hover:text-slate-900 text-xs sm:text-sm md:text-base flex items-center gap-2"
+            >
+              <span class="hidden sm:inline">Info PPDB</span>
+              <span class="sm:hidden">PPDB</span>
+              <i class="fa-brands fa-github"></i>
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button
+              id="mobile-menu-button"
+              class="lg:hidden text-slate-900 focus:outline-none"
+            >
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  id="menu-icon"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                ></path>
+                <path
+                  id="close-icon"
+                  class="hidden"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M6 18L18 6M6 6l12 12"
+                ></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div
+          id="mobile-menu"
+          class="hidden lg:hidden mt-4 pb-6"
+        >
+          <ul class="flex flex-col font-medium space-y-3">
+            <li>
+              <a
+                href="#home"
+                class="block py-4 px-4 hover:bg-slate-600 hover:text-blue-600 rounded transition-colors"
+                >Beranda</a
+              >
+            </li>
+            <li>
+              <a
+                href="#about"
+                class="block py-4 px-4 hover:bg-slate-600 hover:text-blue-600 rounded transition-colors"
+                >About</a
+              >
+            </li>
+            <li>
+              <a
+                href="#profill"
+                class="block py-2 px-4 hover:bg-slate-600 hover:text-blue-600 rounded transition-colors"
+                >Profill</a
+              >
+            </li>
+            <li>
+              <a
+                href="#ekskul"
+                class="block py-2 px-4 hover:bg-slate-600 hover:text-blue-600 rounded transition-colors"
+                >Ekstrakulikuler</a
+              >
+            </li>
+            <li>
+              <a
+                href="#berita"
+                class="block py-2 px-4 hover:bg-slate-600 hover:text-blue-600 rounded transition-colors"
+                >Berita</a
+              >
+            </li>
+            <li>
+              <a
+                href="#gallery"
+                class="block py-2 px-4 hover:bg-slate-600 hover:text-blue-600 rounded transition-colors"
+                >Gallery</a
+              >
+            </li>
+            <li>
+              <a
+                href="#contact"
+                class="block py-2 px-4 hover:bg-slate-600 hover:text-blue-600 rounded transition-colors"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Hero -->
+    <div
+      id="home"
+      class="relative w-full min-h-[70vh] md:min-h-screen overflow-hidden bg-cover bg-center bg-no-repeat py-16 md:py-24 lg:py-20"
+      style="background-image: url('../assets/bg-hero.jpg')"
+      class="opacity-50"
+    >
+      <div class="container mx-auto py-20 px-4">
+        <div class="flex flex-col lg:flex-row items-center gap-12 w-full">
+          <div
+            data-aos="fade-up"
+            class="w-full lg:w-1/2 flex flex-col gap-6"
+          >
+            <h1 class="font-extrabold text-3xl sm:text-4xl xl:text-6xl text-slate-900 leading-tight">
+              SMA NEGERI 4
+              <span class="text-blue-600"> Simeulue Barat</span>
+            </h1>
+            <div class="text-justify leading-relaxed">
+              <p class="text-slate-900 font-medium mb-3">Sekolah Berkarakter Menuju Generasi Unggul.</p>
+              <p class="text-slate-900 font-medium capitalize">
+                Melalui proses pembelajaran yang efektif dan berorientasi pada nilai-nilai karakter, SMA Negeri 4 Simeulue Barat membina peserta didik agar memiliki kompetensi akademik, sikap disiplin, serta tanggung jawab sosial.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <a
+                href="#"
+                class="font-medium text-white bg-blue-600 px-5 py-3 rounded-lg transition-all duration-300 border-2 border-blue-600 hover:bg-transparent hover:text-slate-900"
+              >
+                Get Started <i class="fa-solid fa-angles-right ml-2"></i>
+              </a>
+              <a
+                href="#"
+                class="font-medium text-blue-600 bg-white px-5 py-3 rounded-lg transition-all duration-300 border-2 border-blue-600 hover:bg-blue-600 hover:text-white"
+              >
+                Info PPDB <i class="fa-solid fa-graduation-cap ml-2"></i>
+              </a>
+            </div>
+          </div>
+          <div
+            data-aos="fade-up"
+            class="w-full lg:w-1/2 relative"
+          >
+            <div class="flex justify-center">
+              <img
+                src="../assets/logo sekolah.png"
+                alt="hero-img"
+                width="60% max-w-md xl:max-w-lg object-cover"
+              />
+            </div>
+            <!-- <div class="absolute bottom-4 left-20 sm:bottom-4 sm:left-20 bg-gray-50 rounded-md px-6 py-3">
+              <p class="text-sm font-medium leading-relaxed capitalize">Ilmu itu bukan yang dihafal, tetapi yang memberi manfaat.</p>
+              <p class="text-sm font-medium leading-relaxed">al Imam Asy-Syafi'i rh.</p>
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Hero End -->
+
+    <!-- About -->
+    <div
+      id="about"
+      class="w-full bg-slate-100 py-16"
+    >
+      <div class="container mx-auto px-4">
+        <h1 class="mb-4 font-bold text-center text-2xl sm:text-3xl lg:text-4xl">Tentang<span class="text-blue-600"> Sekolah</span></h1>
+        <p class="text-slate-800 text-center mb-12 max-w-2xl mx-auto">Alasan Kenapa Harus Menempuh Pendidikan Di SMA Negeri 4 Simeulue Barat</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-gray-100 p-6 rounded-lg shadow-md flex flex-col items-center text-center">
+            <img
+              src="../assets/gambar 1.jpg"
+              alt="gambar-1"
+              class="w-28 sm:w-32 rounded-full mb-4 hover:scale-110 transition duration-300"
+            />
+            <a
+              href="#"
+              class="font-semibold text-lg text-slate-800 hover:text-blue-600"
+            >
+              Fasilitas Lengkap
+            </a>
+            <p class="font-medium text-slate-800 mt-1">Penunjang Belajar Dengan Kualitas Terbaik</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-gray-100 p-6 rounded-lg shadow-md flex flex-col items-center text-center">
+            <img
+              src="../assets/gambar 2.jpg"
+              alt="gambar-2"
+              class="w-28 sm:w-32 rounded-full mb-4 hover:scale-110 transition duration-300"
+            />
+            <a
+              href="#"
+              class="font-semibold text-lg text-slate-800 hover:text-blue-600"
+            >
+              Pendidik Profesional
+            </a>
+            <p class="font-medium text-slate-800 mt-1">Guru Berpengalaman, Kompeten & Berdedikasi</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-gray-100 p-6 rounded-lg shadow-md flex flex-col items-center text-center">
+            <img
+              src="../assets/gambar 3.jpg"
+              alt="gambar-3"
+              class="w-28 sm:w-32 rounded-full mb-4 hover:scale-110 transition duration-300"
+            />
+            <a
+              href="#"
+              class="font-semibold text-lg text-slate-800 hover:text-blue-600"
+            >
+              Lingkungan Kondusif
+            </a>
+            <p class="font-medium text-slate-800 mt-1">Aman, Tertib, Nyaman & Mendukung Prestasi</p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="bg-gray-100 p-6 rounded-lg shadow-md flex flex-col items-center text-center">
+            <img
+              src="../assets/gambar 4.jpg"
+              alt="gambar-4"
+              class="w-28 sm:w-32 rounded-full mb-4 hover:scale-110 transition duration-300"
+            />
+            <a
+              href="#"
+              class="font-semibold text-lg text-slate-800 hover:text-blue-600"
+            >
+              Pengembangan Karakter
+            </a>
+            <p class="font-medium text-slate-800 mt-1">Membentuk Kedisiplinan, Mandiri & Berakhlak</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- About End -->
+
+    <!-- Profill -->
+    <div
+      id="profill"
+      class="w-full bg-gray-50 py-16"
+    >
+      <div class="container mx-auto px-4">
+        <h1 class="mb-12 font-bold text-center text-2xl sm:text-3xl lg:text-4xl">Profill<span class="text-blue-600"> Sekolah</span></h1>
+        <div class="flex flex-col lg:flex-row items-center gap-10 max-w-6xl mx-auto">
+          <div class="w-full lg:w-1/2 flex justify-center">
+            <div class="w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80 overflow-hidden rounded-full">
+              <img
+                src="../assets/kepsek.jpg"
+                alt="kepsek"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+          <div class="w-full lg:w-1/2 flex flex-col text-justify">
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-800 mb-1">Sambutan Kepala Sekolah</h2>
+            <p class="text-sm sm:text-base font-semibold text-slate-800 mb-6">Oleh : Denil Mahezwara, S. Pd</p>
+            <p class="text-base mb-4 text-slate-800 leading-relaxed">Assalamu'alaikum Wr. Wb</p>
+            <p class="text-base mb-4 text-slate-800 leading-relaxed capitalize">
+              Puji dan syukur kami panjatkan ke hadirat Tuhan Yang Maha Esa atas rahmat dan karunia-Nya sehingga SMA Negeri 4 Simeulue Barat terus melaksanakan perannya sebagai lembaga pendidikan formal dalam mencerdaskan kehidupan bangsa.
+              Berlandaskan nilai keimanan, ketakwaan, dan penguatan karakter, kami berkomitmen menyelenggarakan pendidikan yang bermutu dan berdaya saing.
+            </p>
+            <p class="text-base mb-6 text-slate-800 leading-relaxed capitalize">
+              Dengan dukungan tenaga pendidik profesional, sarana prasarana yang memadai, serta kerja sama yang baik antara sekolah, orang tua, dan masyarakat, SMA Negeri 4 Simeulue Barat senantiasa berupaya meningkatkan kualitas layanan
+              pendidikan demi kemajuan sumber daya manusia di daerah.
+            </p>
+            <a
+              href="#"
+              class="inline-flex items-center gap-2 w-max font-medium text-white bg-blue-600 px-5 py-3 rounded-lg border-2 border-blue-600 transition duration-300 hover:bg-transparent hover:text-slate-900"
+            >
+              Lihat Selengkapnya <i class="fa-solid fa-angles-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Profill End -->
+
+    <!-- Programs -->
+    <div
+      id="programs"
+      class="w-full bg-slate-100 py-16"
+    >
+      <div class="container mx-auto px-4">
+        <h1 class="mb-4 font-bold text-center text-2xl sm:text-3xl lg:text-4xl">Programs<span class="text-blue-600"> Sekolah</span></h1>
+        <p class="text-slate-800 text-center mb-12 max-w-xl mx-auto">Pilihan Programs Kelas SMA Negeri 4 Simeulue Barat</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+          <div class="bg-blue-600 text-white rounded-xl p-6 shadow-lg transition duration-300 hover:scale-105">
+            <img
+              src="../assets/programs 1.png"
+              alt="programs 1"
+              class="w-12 mb-4"
+            />
+            <h3 class="text-lg font-bold mb-1">Kelas X.A</h3>
+            <p class="text-sm mb-4">Kurikulum Merdeka</p>
+            <a
+              href="#"
+              class="font-semibold hover:text-slate-900"
+              >Details</a
+            >
+          </div>
+          <div class="bg-blue-600 text-white rounded-xl p-6 shadow-lg transition duration-300 hover:scale-105">
+            <img
+              src="../assets/programs 2.png"
+              alt="programs 2"
+              class="w-12 mb-4"
+            />
+            <h3 class="text-lg font-bold mb-1">Kelas X.B</h3>
+            <p class="text-sm mb-4">Kurikulum Merdeka</p>
+            <a
+              href="#"
+              class="font-semibold hover:text-slate-900"
+              >Details</a
+            >
+          </div>
+          <div class="bg-blue-600 text-white rounded-xl p-6 shadow-lg transition duration-300 hover:scale-105">
+            <img
+              src="../assets/programs 1.png"
+              alt="programs 1"
+              class="w-12 mb-4"
+            />
+            <h3 class="text-lg font-bold mb-1">Kelas XI MIPA</h3>
+            <p class="text-sm mb-4">Kurikulum K-13</p>
+            <a
+              href="#"
+              class="font-semibold hover:text-slate-900"
+              >Details</a
+            >
+          </div>
+          <div class="bg-blue-600 text-white rounded-xl p-6 shadow-lg transition duration-300 hover:scale-105">
+            <img
+              src="../assets/programs 2.png"
+              alt="programs 2"
+              class="w-12 mb-4"
+            />
+            <h3 class="text-lg font-bold mb-1">Kelas XII MIPA</h3>
+            <p class="text-sm mb-4">Kurikulum K-13</p>
+            <a
+              href="#"
+              class="font-semibold hover:text-slate-900"
+              >Details</a
+            >
+          </div>
+          <div class="bg-blue-600 text-white rounded-xl p-6 shadow-lg transition duration-300 hover:scale-105">
+            <img
+              src="../assets/programs 1.png"
+              alt="programs 1"
+              class="w-12 mb-4"
+            />
+            <h3 class="text-lg font-bold mb-1">Kelas XII IPS</h3>
+            <p class="text-sm mb-4">Kurikulum K-13</p>
+            <a
+              href="#"
+              class="font-semibold hover:text-slate-900"
+              >Details</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Programs End -->
+
+    <!-- Ekstrakulikuler -->
+    <div
+      id="ekskul"
+      class="w-full bg-white py-16"
+    >
+      <div class="container mx-auto px-4">
+        <h1 class="mb-4 font-bold text-center text-2xl sm:text-3xl lg:text-4xl">Ekstrakulikuler<span class="text-blue-600"> Sekolah</span></h1>
+        <p class="text-slate-800 text-center mb-12 max-w-xl mx-auto">Pilihan Ekstrakulikuler SMA Negeri 4 Simeulue Barat</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+          <div class="bg-slate-100 rounded-xl p-6 shadow-lg transition duration-300 hover:-translate-y-2">
+            <img
+              src="../assets/ekskul 1.jpg"
+              alt="Pramuka"
+              class="w-20 rounded-full mb-4"
+            />
+            <h3 class="text-lg font-bold text-black mb-2 hover:text-blue-600">Pramuka</h3>
+            <p class="text-sm text-black mb-4 capitalize">Membentuk karakter, kepemimpinan, dan kemandirian.</p>
+            <a
+              href="#"
+              class="font-semibold text-black hover:text-blue-600"
+            >
+              Details
+            </a>
+          </div>
+          <div class="bg-slate-100 rounded-xl p-6 shadow-lg transition duration-300 hover:-translate-y-2">
+            <img
+              src="../assets/ekskul 1.jpg"
+              alt="Paskibra"
+              class="w-20 rounded-full mb-4"
+            />
+            <h3 class="text-lg font-bold text-black mb-2 hover:text-blue-600">Paskibra</h3>
+            <p class="text-sm text-black mb-4 capitalize">Membentuk karakter, kepemimpinan, dan kemandirian.</p>
+            <a
+              href="#"
+              class="font-semibold text-black hover:text-blue-600"
+            >
+              Details
+            </a>
+          </div>
+          <div class="bg-slate-100 rounded-xl p-6 shadow-lg transition duration-300 hover:-translate-y-2">
+            <img
+              src="../assets/ekskul 1.jpg"
+              alt="Olahraga"
+              class="w-20 rounded-full mb-4"
+            />
+            <h3 class="text-lg font-bold text-black mb-2 hover:text-blue-600">Olahraga</h3>
+            <p class="text-sm text-black mb-4 capitalize">Mengembangkan kebugaran, sportivitas, dan kerja tim.</p>
+            <a
+              href="#"
+              class="font-semibold text-black hover:text-blue-600"
+            >
+              Details
+            </a>
+          </div>
+          <div class="bg-slate-100 rounded-xl p-6 shadow-lg transition duration-300 hover:-translate-y-2">
+            <img
+              src="../assets/ekskul 1.jpg"
+              alt="ROHIS"
+              class="w-20 rounded-full mb-4"
+            />
+            <h3 class="text-lg font-bold text-black mb-2 hover:text-blue-600">Rohani Islam (ROHIS)</h3>
+            <p class="text-sm text-black mb-4 capitalize">Meningkatkan keimanan, akhlak, dan kepedulian sosial.</p>
+            <a
+              href="#"
+              class="font-semibold text-black hover:text-blue-600"
+            >
+              Details
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Ekstrakulikuler End -->
+
+    <!-- Berita -->
+    <div
+      id="berita"
+      class="bg-slate-100 py-16"
+    >
+      <div class="container mx-auto px-4">
+        <h1 class="mb-4 font-bold text-center text-2xl sm:text-3xl lg:text-4xl">Berita<span class="text-blue-600"> Sekolah</span></h1>
+        <p class="text-slate-800 text-center mb-12">Berita Terbaru</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+          <div class="bg-gray-50 rounded-lg shadow-sm overflow-hidden transition hover:shadow-md">
+            <img
+              src="../assets/berita 1.jpg"
+              alt="Berita"
+              class="w-full h-48 object-cover transition duration-300 hover:scale-105"
+            />
+            <div class="p-4">
+              <p class="text-sm text-black mb-2">13 Desember 2025</p>
+              <a
+                href="#"
+                class="block line-clamp-2 font-bold text-black text-lg leading-relaxed hover:text-blue-600 mb-2"
+              >
+                Seleksi Penerimaan Siswa Baru (SPMB) SMA Negeri 4 Simeulue Barat Sudah Dibuka
+              </a>
+
+              <p class="text-sm font-medium text-black mb-4">Oleh : Admin Sekolah</p>
+              <a
+                href="#"
+                class="font-bold text-black hover:text-blue-600"
+              >
+                Baca Selengkapnya
+              </a>
+            </div>
+          </div>
+          <div class="bg-gray-50 rounded-lg shadow-sm overflow-hidden transition hover:shadow-md">
+            <img
+              src="../assets/berita 1.jpg"
+              class="w-full h-48 object-cover transition duration-300 hover:scale-105"
+            />
+            <div class="p-4">
+              <p class="text-sm text-black mb-2">13 Desember 2025</p>
+              <a
+                href="#"
+                class="block line-clamp-2 font-bold text-black text-lg hover:text-blue-600 mb-2"
+              >
+                Seleksi Penerimaan Siswa Baru (SPMB) SMA Negeri 4 Simeulue Barat Sudah Dibuka
+              </a>
+              <p class="text-sm font-medium text-black mb-4">Oleh : Admin Sekolah</p>
+              <a
+                href="#"
+                class="font-bold text-black hover:text-blue-600"
+                >Baca Selengkapnya</a
+              >
+            </div>
+          </div>
+          <div class="bg-gray-50 rounded-lg shadow-sm overflow-hidden transition hover:shadow-md">
+            <img
+              src="../assets/berita 1.jpg"
+              class="w-full h-48 object-cover transition duration-300 hover:scale-105"
+            />
+            <div class="p-4">
+              <p class="text-sm text-black mb-2">13 Desember 2025</p>
+              <a
+                href="#"
+                class="block line-clamp-2 font-bold text-black text-lg hover:text-blue-600 mb-2"
+              >
+                Seleksi Penerimaan Siswa Baru (SPMB) SMA Negeri 4 Simeulue Barat Sudah Dibuka
+              </a>
+              <p class="text-sm font-medium text-black mb-4">Oleh : Admin Sekolah</p>
+              <a
+                href="#"
+                class="font-bold text-black hover:text-blue-600"
+                >Baca Selengkapnya</a
+              >
+            </div>
+          </div>
+          <div class="bg-gray-50 rounded-lg shadow-sm overflow-hidden transition hover:shadow-md">
+            <img
+              src="../assets/berita 1.jpg"
+              class="w-full h-48 object-cover transition duration-300 hover:scale-105"
+            />
+            <div class="p-4">
+              <p class="text-sm text-black mb-2">13 Desember 2025</p>
+              <a
+                href="#"
+                class="block line-clamp-2 font-bold text-black text-lg hover:text-blue-600 mb-2"
+              >
+                Seleksi Penerimaan Siswa Baru (SPMB) SMA Negeri 4 Simeulue Barat Sudah Dibuka
+              </a>
+              <p class="text-sm font-medium text-black mb-4">Oleh : Admin Sekolah</p>
+              <a
+                href="#"
+                class="font-bold text-black hover:text-blue-600"
+                >Baca Selengkapnya</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="mt-12 flex justify-center">
+          <a
+            href="#"
+            class="bg-blue-600 text-white px-6 py-3 border border-blue-600 font-bold rounded-sm transition hover:bg-transparent hover:text-blue-600"
+          >
+            Read More ...
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- Berita End -->
+
+    <!-- Gallery -->
+    <section
+      id="gallery"
+      class="bg-white py-16"
+    >
+      <div class="container mx-auto px-4">
+        <h1 class="mb-4 font-bold text-center text-2xl sm:text-3xl lg:text-4xl">Gallery<span class="text-blue-600"> Sekolah</span></h1>
+        <p class="text-slate-800 text-center mb-12">Dokumentasi Kegiatan Terbaru</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 w-[90%] mx-auto">
+          <div class="relative overflow-hidden rounded-lg group">
+            <img
+              src="../assets/kegiatan 1.jpg"
+              alt="kegiatan 1"
+              class="w-full h-60 object-cover transition duration-500 group-hover:scale-110"
+            />
+            <div class="absolute inset-x-2 bottom-2 bg-black/40 backdrop-blur-sm rounded-md p-3">
+              <p class="text-white font-medium">Kegiatan Sekolah</p>
+              <span class="text-white text-sm">SMA Negeri 4 Simeulue Barat</span>
+            </div>
+          </div>
+          <div class="relative overflow-hidden rounded-lg group">
+            <img
+              src="../assets/kegiatan 2.jpg"
+              alt="kegiatan 2"
+              class="w-full h-60 object-cover transition duration-500 group-hover:scale-110"
+            />
+            <div class="absolute inset-x-2 bottom-2 bg-black/40 backdrop-blur-sm rounded-md p-3">
+              <p class="text-white font-medium">Kegiatan Sekolah</p>
+              <span class="text-white text-sm">SMA Negeri 4 Simeulue Barat</span>
+            </div>
+          </div>
+          <div class="relative overflow-hidden rounded-lg group">
+            <img
+              src="../assets/kegiatan 3.jpg"
+              alt="kegiatan 3"
+              class="w-full h-60 object-cover transition duration-500 group-hover:scale-110"
+            />
+            <div class="absolute inset-x-2 bottom-2 bg-black/40 backdrop-blur-sm rounded-md p-3">
+              <p class="text-white font-medium">Kegiatan Sekolah</p>
+              <span class="text-white text-sm">SMA Negeri 4 Simeulue Barat</span>
+            </div>
+          </div>
+          <div class="relative overflow-hidden rounded-lg group">
+            <img
+              src="../assets/kegiatan 4.jpg"
+              alt="kegiatan 4"
+              class="w-full h-60 object-cover transition duration-500 group-hover:scale-110"
+            />
+            <div class="absolute inset-x-2 bottom-2 bg-black/40 backdrop-blur-sm rounded-md p-3">
+              <p class="text-white font-medium">Kegiatan Sekolah</p>
+              <span class="text-white text-sm">SMA Negeri 4 Simeulue Barat</span>
+            </div>
+          </div>
+        </div>
+        <div class="mt-12 flex justify-center mb-10">
+          <a
+            href="#"
+            class="bg-blue-600 text-white px-6 py-3 border border-blue-600 font-bold rounded-sm transition hover:bg-transparent hover:text-blue-600"
+          >
+            Read More ...
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- Gallery End -->
+
+    <!-- Footer -->
+    <footer
+      id="contact"
+      class="w-full bg-slate-500 py-12"
+    >
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 w-[90%] mx-auto">
+          <div>
+            <h2 class="text-xl font-bold text-black mb-3">SMA Negeri 4 Simeulue Barat</h2>
+            <p class="text-slate-800 leading-relaxed mb-5">
+              Desa Sembilan, Kec. Simeulue Barat, Kab. Simeulue, Aceh.<br />
+              NPSN : <span class="font-bold">60726436</span>
+            </p>
+            <p class="text-slate-800 leading-relaxed text-sm capitalize">
+              © 2025 SMA Negeri 4 Simeulue Barat. All rights reserved.<br />
+              <span class="font-medium">© Denil Mahezwara</span>
+            </p>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-10 justify-between">
+            <div>
+              <h1 class="text-lg font-bold text-black mb-3">Link Terkait</h1>
+              <ul class="space-y-2">
+                <li>
+                  <a
+                    href="#home"
+                    class="text-slate-800 hover:text-blue-600"
+                    >Beranda</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#about"
+                    class="text-slate-800 hover:text-blue-600"
+                    >About</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#profill"
+                    class="text-slate-800 hover:text-blue-600"
+                    >Profill</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#ekskul"
+                    class="text-slate-800 hover:text-blue-600"
+                    >Ekstrakulikuler</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#berita"
+                    class="text-slate-800 hover:text-blue-600"
+                    >Berita</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#gallery"
+                    class="text-slate-800 hover:text-blue-600"
+                    >Gallery</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h1 class="text-lg font-bold text-black mb-4">Contact Me</h1>
+              <div class="flex gap-4 text-2xl text-slate-800">
+                <a
+                  href="#"
+                  class="hover:text-blue-600 transition"
+                  ><i class="fa-brands fa-facebook"></i
+                ></a>
+                <a
+                  href="#"
+                  class="hover:text-pink-600 transition"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+                <a
+                  href="#"
+                  class="hover:text-green-600 transition"
+                  ><i class="fa-brands fa-whatsapp"></i
+                ></a>
+                <a
+                  href="#"
+                  class="hover:text-sky-600 transition"
+                  ><i class="fa-brands fa-twitter"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer End -->
+    <!-- Scroll Up Button -->
+    <button
+      id="scroll-to-top"
+      class="fixed bottom-6 right-6 bg-blue-600 text-white p-4 rounded-full shadow-lg hover:bg-blue-800 transition-all duration-100 opacity-0 invisible z-50"
+    >
+      <svg
+        class="w-6 h-6"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M5 10l7-7m0 0l7 7m-7-7v18"
+        ></path>
+      </svg>
+    </button>
+    <script src="../src/js/script.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
